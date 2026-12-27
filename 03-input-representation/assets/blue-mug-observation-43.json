@@ -1,0 +1,42 @@
+{
+  "image": "blue-mug-frame-43.png",
+  "instruction": "Place the blue mug on the plate.",
+  "robot_state": [
+    1.030097246170044,
+    0.16293872892856598,
+    1.2356064319610596,
+    0.18374890089035034,
+    1.570963740348816,
+    -1.029495358467102
+  ],
+  "robot_state_metadata": {
+    "field": "observation.state",
+    "description": "Current arm joint angles in recorded order",
+    "units": "radians",
+    "dtype": "float32",
+    "shape": [
+      6
+    ]
+  },
+  "image_metadata": {
+    "field": "observation.image",
+    "color_mode": "RGB",
+    "shape_hwc": [
+      256,
+      256,
+      3
+    ]
+  },
+  "source": {
+    "dataset": "https://huggingface.co/datasets/Datawhale/datawhale_eai_pnp_language",
+    "license": "Apache-2.0",
+    "environment": "MuJoCo OMY",
+    "revision": "356f09a1feffa8f101837dc0d7d47cf1b209ca0e",
+    "parquet": "https://huggingface.co/datasets/Datawhale/datawhale_eai_pnp_language/blob/356f09a1feffa8f101837dc0d7d47cf1b209ca0e/data/chunk-000/episode_000000.parquet",
+    "episode_index": 0,
+    "frame_index": 43,
+    "timestamp_seconds": 2.1500000953674316,
+    "task_index": 0,
+    "index": 43
+  }
+}
