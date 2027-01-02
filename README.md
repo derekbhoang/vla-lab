@@ -19,3 +19,7 @@
 | 13 | Advanced architectures | How do modern VLA architectures differ? |
 | 14 | Implementation | Can we build and inspect a VLA ourselves? |
 | 15 | Evaluation and research | How can we understand failures and improve it? |
+
+## Shared assets
+
+The [assets folder](assets/) holds the blue-mug image, its observation record, and the OpenVLA data used in Phases 3 and 4. You can run each notebook from its phase folder or the repository root.
